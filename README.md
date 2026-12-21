@@ -1,8 +1,7 @@
-# MicroPetal Uno R1
+# MicroCANOBy
 
-[Get the MicroPetal Uno R1 Founders Edition at iMania](https://www.imania.dk/micropetal-uno-r1-founders-edition.htm).
 
-![MicroPetal Uno R1 board, top side](docs/images/micropetal-uno-r1.jpg)
+![MicroCANOBy board, top side](docs/images/microcanoby.jpg)
 
 Arduino Uno-format board accommodating PY32F071 and PY32F072. The initial assembly and software target is **PY32F071C1BU6**; F072 software support is not implemented yet.
 
