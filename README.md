@@ -3,7 +3,7 @@
 
 ![MicroCANOBy board, top side](docs/images/microcanoby.jpg)
 
-Arduino Uno-format board accommodating PY32F071 and PY32F072. The initial assembly and software target is **PY32F071C1BU6**; F072 software support is not implemented yet.
+Arduino Uno-format board accommodating PY32F071 and PY32F072. The initial assembly and software target is **PY32F072C8T6**; F072 software support is not implemented yet.
 
 ## Hardware
 
@@ -20,29 +20,3 @@ The experimental Arduino core, PlatformIO platform, tools and examples live in [
 Software is compile-tested, not yet hardware-validated.
 
 Run software commands from `software/`, e.g. `cd software` before following either guide.
-
-
-## Getting a PCB
-
-Prefer a ready-made board? [Get the MicroPetal Uno R1 Founders Edition at iMania](https://www.imania.dk/micropetal-uno-r1-founders-edition.htm). To manufacture your own, use the files in [`production/`](production/).
-This project is kindly sponsored by JLCPCB. They offer cheap, professional looking PCBs and super fast delivery.
-
-Step 1: Get the gerber file zip package from the /hardware folder
-/hardware/rev2/rev2-1316.zip for instance.
-
-Step 2: Upload to JLCPCB [https://jlcpcb.com](https://jlcpcb.com/?from=Anders_N)
-
-<img src="https://github.com/AndersBNielsen/65uino/blob/main/images/upload.png?raw=true" alt="Upload" style="width: 220px;">
-
-Step 3: Pick your color, surface finish and order.
-
-<img src="https://github.com/AndersBNielsen/65uino/blob/main/images/settings.png?raw=true" alt="Select settings" style="width: 220px;">
-
-<img src="https://github.com/AndersBNielsen/65uino/blob/main/images/save.png?raw=true" alt="Save your choice" style="width: 220px;">
-
-If you want JLCPCB to assemble a board, the BOM and placement files are also in the repo. 
-
-You can use these affiliate links to get a board for $2 and also get $80 worth of New User Coupons at: https://jlcpcb.com/?from=Anders_N
-
-And in case you also want to order a 3D-printed case you can use this link. 
-How to Get a $7 3D Printing Coupon: https://jlc3dp.com/?from=Anders_N
